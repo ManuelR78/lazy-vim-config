@@ -69,16 +69,17 @@ https://github.com/ManuelR78/lazy-vim-config.git ~/.config/nvim
 
 ## Structure
 
+```text
 ~/.config/nvim/
-├── init.lua # require("config.lazy")
+├── init.lua                  # require("config.lazy")
 ├── lua/
-│ ├── config/
-│ │ ├── lazy.lua # bootstrap + require options/keymaps
-│ │ ├── options.lua # vim.o / vim.opt settings
-│ │ └── keymaps.lua # global keymaps
-│ └── plugins/ # one file per plugin
-└── lsp/ # optional: per-server configs
-
+│   ├── config/
+│   │   ├── lazy.lua          # bootstrap + require options/keymaps
+│   │   ├── options.lua       # vim.o / vim.opt settings
+│   │   └── keymaps.lua       # global keymaps
+│   └── plugins/              # one file per plugin
+└── lsp/                      # optional: per-server configs
+```
 
 ## Plugin overview
 
